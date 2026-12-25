@@ -1,0 +1,29 @@
+[machine-path]:6682: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [machine-path]:848.)
+  attn_output = scaled_dot_product_attention(
+{"method": "NAR4Rec-slate-adapted", "epoch": 0, "validation_NDCG@6": 0.12441226786912143, "generator_active": false, "loss": 3.9857676029205322}
+{"method": "NAR4Rec-slate-adapted", "epoch": 1, "validation_NDCG@6": 0.23964722127247828, "generator_active": false, "loss": 3.8586368560791016}
+{"method": "NAR4Rec-slate-adapted", "epoch": 2, "validation_NDCG@6": 0.21207269013709396, "generator_active": false, "loss": 3.780611991882324}
+{"method": "NAR4Rec-slate-adapted", "epoch": 3, "validation_NDCG@6": 0.27184145164780327, "generator_active": false, "loss": 3.7042458057403564}
+{"method": "NAR4Rec-slate-adapted", "epoch": 4, "validation_NDCG@6": 0.2949076176610726, "generator_active": false, "loss": 3.689256429672241}
+{"method": "NAR4Rec-slate-adapted", "epoch": 5, "validation_NDCG@6": 0.26760315495047354, "generator_active": false, "loss": 3.648587226867676}
+{"method": "NAR4Rec-slate-adapted", "epoch": 6, "validation_NDCG@6": 0.3262027620181104, "generator_active": false, "loss": 3.6340646743774414}
+{"method": "NAR4Rec-slate-adapted", "epoch": 7, "validation_NDCG@6": 0.22636511032236756, "generator_active": false, "loss": 3.6358530521392822}
+{"method": "NAR4Rec-slate-adapted", "epoch": 8, "validation_NDCG@6": 0.2646190049101741, "generator_active": false, "loss": 3.6166491508483887}
+{"method": "NAR4Rec-slate-adapted", "epoch": 9, "validation_NDCG@6": 0.29206919608258103, "generator_active": false, "loss": 3.625863552093506}
+{"method": "NAR4Rec-slate-adapted", "epoch": 10, "validation_NDCG@6": 0.18762039363511418, "generator_active": false, "loss": 3.5883426666259766}
+{"method": "NAR4Rec-slate-adapted", "epoch": 11, "validation_NDCG@6": 0.1794215811245974, "generator_active": false, "loss": 3.5608909130096436}
+{"method": "NAR4Rec-slate-adapted", "epoch": 12, "validation_NDCG@6": 0.14031718442260435, "generator_active": false, "loss": 3.5720980167388916}
+{"method": "NAR4Rec-slate-adapted", "epoch": 13, "validation_NDCG@6": 0.12356159029780683, "generator_active": false, "loss": 3.572911262512207}
+{"method": "NAR4Rec-slate-adapted", "epoch": 14, "validation_NDCG@6": 0.09464650939979334, "generator_active": false, "loss": 3.554900884628296}
+{"method": "NAR4Rec-slate-adapted", "epoch": 15, "validation_NDCG@6": 0.08322031285036512, "generator_active": false, "loss": 3.5992980003356934}
+{"method": "NAR4Rec-slate-adapted", "epoch": 16, "validation_NDCG@6": 0.07976477630090299, "generator_active": false, "loss": 3.5206358432769775}
+{"method": "NAR4Rec-slate-adapted", "epoch": 17, "validation_NDCG@6": 0.07986397680979687, "generator_active": false, "loss": 3.5042121410369873}
+{"method": "NAR4Rec-slate-adapted", "epoch": 18, "validation_NDCG@6": 0.09409093016206659, "generator_active": false, "loss": 3.5206644535064697}
+{"method": "NAR4Rec-slate-adapted", "epoch": 19, "validation_NDCG@6": 0.08134848705240354, "generator_active": false, "loss": 3.4921839237213135}
+{"method": "NAR4Rec-slate-adapted", "epoch": 20, "validation_NDCG@6": 0.13353464586822178, "generator_active": false, "loss": 3.500861883163452}
+{"method": "NAR4Rec-slate-adapted", "epoch": 21, "validation_NDCG@6": 0.08156786321497968, "generator_active": false, "loss": 3.4720306396484375}
+{"method": "NAR4Rec-slate-adapted", "epoch": 22, "validation_NDCG@6": 0.0895718649258452, "generator_active": false, "loss": 3.4781806468963623}
+{"method": "NAR4Rec-slate-adapted", "epoch": 23, "validation_NDCG@6": 0.09061321695785, "generator_active": false, "loss": 3.4480466842651367}
+{"method": "NAR4Rec-slate-adapted", "epoch": 24, "validation_NDCG@6": 0.0696770381467924, "generator_active": false, "loss": 3.4212260246276855}
+{"method": "NAR4Rec-slate-adapted", "epoch": 25, "validation_NDCG@6": 0.09231404551092894, "generator_active": false, "loss": 3.443575859069824}
+{"method": "NAR4Rec-slate-adapted", "epoch": 26, "validation_NDCG@6": 0.08637266043568667, "generator_active": false, "loss": 3.405698776245117}

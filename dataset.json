@@ -1,0 +1,83 @@
+{
+  "ml-1m": {
+    "statistics": {
+      "his_len": 100,
+      "item_num": 3043,
+      "user_num": 6022
+    },
+    "splits": {
+      "train": {
+        "users": 4756,
+        "rows": 4756,
+        "sha256": "d6598dba1848d00b950d65bb2ecdeaca908c30fec1753fa2c816e3ecb1be13f5",
+        "candidates_sha256": "58ff019c5c63a635d5a88488d91c2b7d48f9f303e4c699641cf5f732b59c0f41"
+      },
+      "val": {
+        "users": 594,
+        "rows": 594,
+        "sha256": "8bdd2ebe1cb2783e6fa686298e1dbfb1231b50b6a4c3e3bdfe2ec339abcbf039",
+        "candidates_sha256": "176dbf82ff7dabca0574a61cd0d773a1c6a9a022d04971bae89c3a0ab5a528eb"
+      },
+      "test": {
+        "users": 596,
+        "rows": 596,
+        "sha256": "850dca0f470165954a9d76b1bd616dcd02551d158834ba99480709f35267b07d",
+        "candidates_sha256": "ebab1bceb7f9f2632cfb713a6708e0bd297a61dfc34ab995ffc71aeefa531921"
+      }
+    }
+  },
+  "kuaireal": {
+    "statistics": {
+      "his_len": 50,
+      "item_num": 10395,
+      "user_num": 89416
+    },
+    "splits": {
+      "train": {
+        "users": 71120,
+        "rows": 71120,
+        "sha256": "d3b35ea9f9bea7f3c3a9f1f829904290a1b2d50fd81704fa7422d0ff849bb0f6",
+        "candidates_sha256": "4dfec2ef36b4d61a304678d51fb329e006be3414d3c6598e90b6b48c908e2fb6"
+      },
+      "val": {
+        "users": 8890,
+        "rows": 8890,
+        "sha256": "b05bf03f57becb7b37d6b4bad0f1989d0b9d348992869f75316e328775ea4fe4",
+        "candidates_sha256": "cb12d66e47e9dbf7a7241993a3aabafd28a7f4f177bbd04a517feb36416adcdb"
+      },
+      "test": {
+        "users": 8890,
+        "rows": 8890,
+        "sha256": "d8236e32cb79a140a757da4fd457da84f3220a649fff662be14311a247459551",
+        "candidates_sha256": "55a363d09f48a5831dae393f439d64b6fb8385099f38c43facdb56bc94bf1815"
+      }
+    }
+  },
+  "book": {
+    "statistics": {
+      "his_len": 50,
+      "item_num": 38121,
+      "user_num": 35736
+    },
+    "splits": {
+      "train": {
+        "users": 28556,
+        "rows": 28556,
+        "sha256": "e80eb73719813e031b34911aa429ebbff2041175e45c0e3dd08dfcb897c8b255",
+        "candidates_sha256": "0cd607074a20a52b4fb3f586f667fa148f7311835e587b99120b3870bd03422e"
+      },
+      "val": {
+        "users": 3569,
+        "rows": 3569,
+        "sha256": "3c900fe8bd34093fc182e4d2c72efe80881c1868ebb9d295311276edd1bfbd4e",
+        "candidates_sha256": "5598be7256a9ebca8982e86838a0bf9994d62d6e64888145bb31894896b96ac7"
+      },
+      "test": {
+        "users": 3570,
+        "rows": 3570,
+        "sha256": "544c5819931e664de02d8be07b8c13dcc44efa6aeab519968969944fa6ed2308",
+        "candidates_sha256": "6145a6ef1fbc7982584a07e5a330ee6111e22c4948b8429c8d6ad7479e745dd4"
+      }
+    }
+  }
+}

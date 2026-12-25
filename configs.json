@@ -1,0 +1,98 @@
+{
+  "ml-1m": {
+    "DNR-G": {
+      "learning_rate": 0.001,
+      "dropout": 0.5,
+      "lambda_noise": 0.4,
+      "lambda_m": 0.4,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-B": {
+      "learning_rate": 0.002,
+      "dropout": 0.3,
+      "lambda_noise": 0.4,
+      "lambda_m": 0.6,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-BL": {
+      "learning_rate": 0.002,
+      "dropout": 0.3,
+      "lambda_noise": 0.4,
+      "lambda_m": 0.6,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    }
+  },
+  "kuaireal": {
+    "DNR-G": {
+      "learning_rate": 0.0005,
+      "dropout": 0.3,
+      "lambda_noise": 0.3,
+      "lambda_m": 0.6,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-B": {
+      "learning_rate": 0.001,
+      "dropout": 0.1,
+      "lambda_noise": 0.3,
+      "lambda_m": 0.6,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-BL": {
+      "learning_rate": 0.001,
+      "dropout": 0.3,
+      "lambda_noise": 0.3,
+      "lambda_m": 0.6,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    }
+  },
+  "book": {
+    "DNR-G": {
+      "learning_rate": 0.001,
+      "dropout": 0.3,
+      "lambda_noise": 0.5,
+      "lambda_m": 0.4,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-B": {
+      "learning_rate": 0.00025,
+      "dropout": 0.1,
+      "lambda_noise": 0.5,
+      "lambda_m": 0.4,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    },
+    "DNR-BL": {
+      "learning_rate": 0.00025,
+      "dropout": 0.1,
+      "lambda_noise": 0.5,
+      "lambda_m": 0.4,
+      "lambda_rank": 0.0,
+      "lambda_kl": 0.1,
+      "generator_switch": 0,
+      "epochs": 160
+    }
+  }
+}

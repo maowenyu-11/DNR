@@ -1,0 +1,24 @@
+[machine-path]:6682: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [machine-path]:848.)
+  attn_output = scaled_dot_product_attention(
+{"method": "EGRank-slate-adapted", "epoch": 0, "validation_NDCG@6": 0.06098564412034983, "generator_active": false, "loss": 0.4109329581260681}
+{"method": "EGRank-slate-adapted", "epoch": 1, "validation_NDCG@6": 0.06471143187874209, "generator_active": false, "loss": 0.3179400861263275}
+{"method": "EGRank-slate-adapted", "epoch": 2, "validation_NDCG@6": 0.06021270180499279, "generator_active": false, "loss": 0.2734413743019104}
+{"method": "EGRank-slate-adapted", "epoch": 3, "validation_NDCG@6": 0.055749689801218506, "generator_active": false, "loss": 0.269174188375473}
+{"method": "EGRank-slate-adapted", "epoch": 4, "validation_NDCG@6": 0.05511697310545532, "generator_active": false, "loss": 0.2629276514053345}
+{"method": "EGRank-slate-adapted", "epoch": 5, "validation_NDCG@6": 0.05673928881037401, "generator_active": false, "loss": 0.26661407947540283}
+{"method": "EGRank-slate-adapted", "epoch": 6, "validation_NDCG@6": 0.059305744554859284, "generator_active": false, "loss": 0.25520291924476624}
+{"method": "EGRank-slate-adapted", "epoch": 7, "validation_NDCG@6": 0.05414134275334879, "generator_active": false, "loss": 0.2630189061164856}
+{"method": "EGRank-slate-adapted", "epoch": 8, "validation_NDCG@6": 0.04767104495188333, "generator_active": false, "loss": 0.25478166341781616}
+{"method": "EGRank-slate-adapted", "epoch": 9, "validation_NDCG@6": 0.035353659797127554, "generator_active": false, "loss": 0.2485487014055252}
+{"method": "EGRank-slate-adapted", "epoch": 10, "validation_NDCG@6": 0.039743047549156786, "generator_active": false, "loss": 0.25088024139404297}
+{"method": "EGRank-slate-adapted", "epoch": 11, "validation_NDCG@6": 0.02918652810737535, "generator_active": false, "loss": 0.23446330428123474}
+{"method": "EGRank-slate-adapted", "epoch": 12, "validation_NDCG@6": 0.034091689689496496, "generator_active": false, "loss": 0.22811846435070038}
+{"method": "EGRank-slate-adapted", "epoch": 13, "validation_NDCG@6": 0.030218755657736195, "generator_active": false, "loss": 0.2404479682445526}
+{"method": "EGRank-slate-adapted", "epoch": 14, "validation_NDCG@6": 0.03041279775811184, "generator_active": false, "loss": 0.24099138379096985}
+{"method": "EGRank-slate-adapted", "epoch": 15, "validation_NDCG@6": 0.03379068088083262, "generator_active": false, "loss": 0.22405080497264862}
+{"method": "EGRank-slate-adapted", "epoch": 16, "validation_NDCG@6": 0.02876544395417, "generator_active": false, "loss": 0.2405623495578766}
+{"method": "EGRank-slate-adapted", "epoch": 17, "validation_NDCG@6": 0.02681374647260062, "generator_active": false, "loss": 0.2309253215789795}
+{"method": "EGRank-slate-adapted", "epoch": 18, "validation_NDCG@6": 0.023345759571294384, "generator_active": false, "loss": 0.22836986184120178}
+{"method": "EGRank-slate-adapted", "epoch": 19, "validation_NDCG@6": 0.030241472019184607, "generator_active": false, "loss": 0.23055201768875122}
+{"method": "EGRank-slate-adapted", "epoch": 20, "validation_NDCG@6": 0.026779196323652426, "generator_active": false, "loss": 0.2254711538553238}
+{"method": "EGRank-slate-adapted", "epoch": 21, "validation_NDCG@6": 0.025756617044390438, "generator_active": false, "loss": 0.2324390411376953}

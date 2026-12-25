@@ -1,0 +1,29 @@
+[machine-path]:6682: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [machine-path]:848.)
+  attn_output = scaled_dot_product_attention(
+{"method": "EGRank-slate-adapted", "epoch": 0, "validation_NDCG@6": 0.05551037481048405, "generator_active": false, "loss": 0.2848133444786072}
+{"method": "EGRank-slate-adapted", "epoch": 1, "validation_NDCG@6": 0.03824098971341931, "generator_active": false, "loss": 0.27445748448371887}
+{"method": "EGRank-slate-adapted", "epoch": 2, "validation_NDCG@6": 0.04946694710002717, "generator_active": false, "loss": 0.2615915536880493}
+{"method": "EGRank-slate-adapted", "epoch": 3, "validation_NDCG@6": 0.06759142097421682, "generator_active": false, "loss": 0.2651081383228302}
+{"method": "EGRank-slate-adapted", "epoch": 4, "validation_NDCG@6": 0.07703756636998599, "generator_active": false, "loss": 0.266695499420166}
+{"method": "EGRank-slate-adapted", "epoch": 5, "validation_NDCG@6": 0.07846796691561171, "generator_active": false, "loss": 0.2593211531639099}
+{"method": "EGRank-slate-adapted", "epoch": 6, "validation_NDCG@6": 0.07950028369462066, "generator_active": false, "loss": 0.2562248706817627}
+{"method": "EGRank-slate-adapted", "epoch": 7, "validation_NDCG@6": 0.0778025879589644, "generator_active": false, "loss": 0.26105234026908875}
+{"method": "EGRank-slate-adapted", "epoch": 8, "validation_NDCG@6": 0.07741029953309614, "generator_active": false, "loss": 0.259124755859375}
+{"method": "EGRank-slate-adapted", "epoch": 9, "validation_NDCG@6": 0.07507597949667603, "generator_active": false, "loss": 0.25907981395721436}
+{"method": "EGRank-slate-adapted", "epoch": 10, "validation_NDCG@6": 0.07621500285964584, "generator_active": false, "loss": 0.2560979127883911}
+{"method": "EGRank-slate-adapted", "epoch": 11, "validation_NDCG@6": 0.07823603249128544, "generator_active": false, "loss": 0.2525566816329956}
+{"method": "EGRank-slate-adapted", "epoch": 12, "validation_NDCG@6": 0.07610444592192481, "generator_active": false, "loss": 0.25077658891677856}
+{"method": "EGRank-slate-adapted", "epoch": 13, "validation_NDCG@6": 0.07442162159510614, "generator_active": false, "loss": 0.2507129907608032}
+{"method": "EGRank-slate-adapted", "epoch": 14, "validation_NDCG@6": 0.07302616164260119, "generator_active": false, "loss": 0.24587716162204742}
+{"method": "EGRank-slate-adapted", "epoch": 15, "validation_NDCG@6": 0.07273008753206366, "generator_active": false, "loss": 0.25015711784362793}
+{"method": "EGRank-slate-adapted", "epoch": 16, "validation_NDCG@6": 0.07134102197678778, "generator_active": false, "loss": 0.24898973107337952}
+{"method": "EGRank-slate-adapted", "epoch": 17, "validation_NDCG@6": 0.06877908570424382, "generator_active": false, "loss": 0.2428702712059021}
+{"method": "EGRank-slate-adapted", "epoch": 18, "validation_NDCG@6": 0.06935905689512037, "generator_active": false, "loss": 0.23935484886169434}
+{"method": "EGRank-slate-adapted", "epoch": 19, "validation_NDCG@6": 0.06800500151087976, "generator_active": false, "loss": 0.23510347306728363}
+{"method": "EGRank-slate-adapted", "epoch": 20, "validation_NDCG@6": 0.06745984286949452, "generator_active": false, "loss": 0.2420210987329483}
+{"method": "EGRank-slate-adapted", "epoch": 21, "validation_NDCG@6": 0.06550490531209618, "generator_active": false, "loss": 0.24248629808425903}
+{"method": "EGRank-slate-adapted", "epoch": 22, "validation_NDCG@6": 0.06466877606801659, "generator_active": false, "loss": 0.24269062280654907}
+{"method": "EGRank-slate-adapted", "epoch": 23, "validation_NDCG@6": 0.06428027963316418, "generator_active": false, "loss": 0.23878860473632812}
+{"method": "EGRank-slate-adapted", "epoch": 24, "validation_NDCG@6": 0.06349644037485748, "generator_active": false, "loss": 0.2270827293395996}
+{"method": "EGRank-slate-adapted", "epoch": 25, "validation_NDCG@6": 0.06118393805455502, "generator_active": false, "loss": 0.22885438799858093}
+{"method": "EGRank-slate-adapted", "epoch": 26, "validation_NDCG@6": 0.06043771310956169, "generator_active": false, "loss": 0.23835685849189758}

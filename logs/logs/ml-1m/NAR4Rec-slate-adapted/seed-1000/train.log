@@ -1,0 +1,28 @@
+[machine-path]:6682: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [machine-path]:848.)
+  attn_output = scaled_dot_product_attention(
+{"method": "NAR4Rec-slate-adapted", "epoch": 0, "validation_NDCG@6": 0.1949061792929397, "generator_active": false, "loss": 4.227611064910889}
+{"method": "NAR4Rec-slate-adapted", "epoch": 1, "validation_NDCG@6": 0.12876546373245795, "generator_active": false, "loss": 4.0800371170043945}
+{"method": "NAR4Rec-slate-adapted", "epoch": 2, "validation_NDCG@6": 0.083077984170823, "generator_active": false, "loss": 4.022426605224609}
+{"method": "NAR4Rec-slate-adapted", "epoch": 3, "validation_NDCG@6": 0.13973205679076703, "generator_active": false, "loss": 3.9758641719818115}
+{"method": "NAR4Rec-slate-adapted", "epoch": 4, "validation_NDCG@6": 0.15685871640562696, "generator_active": false, "loss": 3.965785503387451}
+{"method": "NAR4Rec-slate-adapted", "epoch": 5, "validation_NDCG@6": 0.22082782969289808, "generator_active": false, "loss": 3.940237283706665}
+{"method": "NAR4Rec-slate-adapted", "epoch": 6, "validation_NDCG@6": 0.21338211688450184, "generator_active": false, "loss": 3.928598165512085}
+{"method": "NAR4Rec-slate-adapted", "epoch": 7, "validation_NDCG@6": 0.13663573382543584, "generator_active": false, "loss": 3.8871617317199707}
+{"method": "NAR4Rec-slate-adapted", "epoch": 8, "validation_NDCG@6": 0.2147247374804474, "generator_active": false, "loss": 3.86989426612854}
+{"method": "NAR4Rec-slate-adapted", "epoch": 9, "validation_NDCG@6": 0.16862995719199478, "generator_active": false, "loss": 3.849621534347534}
+{"method": "NAR4Rec-slate-adapted", "epoch": 10, "validation_NDCG@6": 0.20417209648521442, "generator_active": false, "loss": 3.840993642807007}
+{"method": "NAR4Rec-slate-adapted", "epoch": 11, "validation_NDCG@6": 0.12638002712322033, "generator_active": false, "loss": 3.8251917362213135}
+{"method": "NAR4Rec-slate-adapted", "epoch": 12, "validation_NDCG@6": 0.07516398259447439, "generator_active": false, "loss": 3.8050506114959717}
+{"method": "NAR4Rec-slate-adapted", "epoch": 13, "validation_NDCG@6": 0.061249338549626685, "generator_active": false, "loss": 3.7980082035064697}
+{"method": "NAR4Rec-slate-adapted", "epoch": 14, "validation_NDCG@6": 0.0651715107004363, "generator_active": false, "loss": 3.756225347518921}
+{"method": "NAR4Rec-slate-adapted", "epoch": 15, "validation_NDCG@6": 0.1044242230635261, "generator_active": false, "loss": 3.7639801502227783}
+{"method": "NAR4Rec-slate-adapted", "epoch": 16, "validation_NDCG@6": 0.15097247578109668, "generator_active": false, "loss": 3.753847599029541}
+{"method": "NAR4Rec-slate-adapted", "epoch": 17, "validation_NDCG@6": 0.056316982976591975, "generator_active": false, "loss": 3.7314043045043945}
+{"method": "NAR4Rec-slate-adapted", "epoch": 18, "validation_NDCG@6": 0.16094183037185594, "generator_active": false, "loss": 3.709805488586426}
+{"method": "NAR4Rec-slate-adapted", "epoch": 19, "validation_NDCG@6": 0.0668313146469416, "generator_active": false, "loss": 3.7354140281677246}
+{"method": "NAR4Rec-slate-adapted", "epoch": 20, "validation_NDCG@6": 0.10949541715472091, "generator_active": false, "loss": 3.7089667320251465}
+{"method": "NAR4Rec-slate-adapted", "epoch": 21, "validation_NDCG@6": 0.17375154431258566, "generator_active": false, "loss": 3.6755311489105225}
+{"method": "NAR4Rec-slate-adapted", "epoch": 22, "validation_NDCG@6": 0.09413478988918733, "generator_active": false, "loss": 3.6587483882904053}
+{"method": "NAR4Rec-slate-adapted", "epoch": 23, "validation_NDCG@6": 0.14324168966953035, "generator_active": false, "loss": 3.6714870929718018}
+{"method": "NAR4Rec-slate-adapted", "epoch": 24, "validation_NDCG@6": 0.1379637587982369, "generator_active": false, "loss": 3.647343158721924}
+{"method": "NAR4Rec-slate-adapted", "epoch": 25, "validation_NDCG@6": 0.1516537472965304, "generator_active": false, "loss": 3.609060764312744}

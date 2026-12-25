@@ -1,0 +1,24 @@
+[machine-path]:6682: UserWarning: 1Torch was not compiled with memory efficient attention. (Triggered internally at [machine-path]:848.)
+  attn_output = scaled_dot_product_attention(
+{"method": "SetRank-reference-without", "epoch": 0, "validation_NDCG@6": 0.10410992171347011, "generator_active": false, "loss": 0.09804002940654755}
+{"method": "SetRank-reference-without", "epoch": 1, "validation_NDCG@6": 0.101381521427046, "generator_active": false, "loss": 0.09803881496191025}
+{"method": "SetRank-reference-without", "epoch": 2, "validation_NDCG@6": 0.10096123368331121, "generator_active": false, "loss": 0.09803890436887741}
+{"method": "SetRank-reference-without", "epoch": 3, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803890436887741}
+{"method": "SetRank-reference-without", "epoch": 4, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 5, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 6, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 7, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 8, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803886711597443}
+{"method": "SetRank-reference-without", "epoch": 9, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 10, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 11, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 12, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 13, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 14, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 15, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 16, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 17, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 18, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 19, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"method": "SetRank-reference-without", "epoch": 20, "validation_NDCG@6": 0.10091961039221549, "generator_active": false, "loss": 0.09803888201713562}
+{"task_id": "baseline_train-kuaireal-SetRank-reference-without-seed999", "status": "completed", "phase": "baseline_train"}
